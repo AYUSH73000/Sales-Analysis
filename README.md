@@ -1,28 +1,47 @@
 # Data Analytics in Sales Domain
 
-## Overview
-This project focuses on applying data analytics techniques to the sales domain. The goal is to derive insights that can help improve sales performance and drive business strategies.
+This project focuses on understanding how sales vary across regions, products, and customers. I used Python for data processing and visualization, and Power BI to create a dashboard that highlights important insights like top-performing regions, revenue trends, and customer segments.
 
-## Excel Sheet
-- The Excel file provided in the repository is used in the project.
+# 📊 Key Highlights
 
-## Files Included
-- Detailed reports
-- Code files
-- Documentation on analytics methodologies
-- Visualizations and dashboards
+Cleaned, transformed, and merged multi-table sales datasets for analysis
 
-## How to Contribute
-1. Star the repository if you find it useful.
-2. Leave a comment with your thoughts or questions.
-3. Share the project with others who might benefit from it.
+Performed EDA to identify seasonal trends, revenue patterns, and margin insights
 
-## Video
-Project Video: https://youtu.be/LOPnZclka0o
+Engineered new features including profit, margin %, and monthly time indicators
 
-## Contact
-For inquiries or collaboration opportunities, please reach out via GitHub.
+Built an interactive multi-page Power BI dashboard for sales performance, customers, and products
 
----
+Identified top-performing regions, high-value customers, and low-performing SKUs
 
-Thank you for your support! Your engagement helps improve the project and make more resources available.
+Provided actionable business recommendations to improve revenue and profitability
+
+# 🛠 Tools & Skills Used
+
+Tools:
+
+Python (Pandas, NumPy, Matplotlib)
+
+Power BI
+
+Excel
+
+Jupyter Notebook
+
+Skills:
+
+Data Cleaning & Preprocessing
+
+Exploratory Data Analysis (EDA)
+
+Data Visualization
+
+Feature Engineering
+
+Dashboard Development
+
+Business Insights & Recommendation Building
+
+# ⭐ Summary
+
+This project demonstrates end-to-end analytics capability—from raw data preparation to insight generation and dashboard development. The analysis revealed key trends across products, regions, channels, and customers, enabling strategic recommendations for improving sales performance, optimizing pricing, and expanding high-margin opportunities.
